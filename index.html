@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arena // Rock-Paper-Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Tactical RPS</h1>
+            <div class="score-board">
+                <div class="score-box">
+                    <span class="label">YOU</span>
+                    <span id="player-score" class="count">0</span>
+                </div>
+                <div class="score-box">
+                    <span class="label">CPU</span>
+                    <span id="cpu-score" class="count">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="game-zone">
+            <div id="status-display" class="message-banner">
+                Select your weapon to begin encounter.
+            </div>
+
+            <div class="battlefield">
+                <div class="choice-preview">
+                    <span class="side-label">Your Pick</span>
+                    <div id="player-mirror" class="slot">—</div>
+                </div>
+                <div class="choice-preview">
+                    <span class="side-label">CPU Pick</span>
+                    <div id="cpu-mirror" class="slot">—</div>
+                </div>
+            </div>
+
+            <div class="controls-grid">
+                <button class="weapon-btn" data-weapon="rock">🪨 Rock</button>
+                <button class="weapon-btn" data-weapon="paper">📄 Paper</button>
+                <button class="weapon-btn" data-weapon="scissors">✂️ Scissors</button>
+            </div>
+        </main>
+
+        <footer>
+            <button id="reset-session" class="clear-btn">Reset Analytics</button>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
